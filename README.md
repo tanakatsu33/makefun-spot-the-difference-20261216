@@ -87,15 +87,7 @@ The entry program copies `game/` and `screenshots/` to the chosen output directo
 
 ## Verification
 
-An optional browser smoke test (requires your own local Playwright installation) covers the three-room journey, screenshot modes, a 45-pixel off-center find, matching rings, pause covers, hints, keyboard controls, timeout, replay, and mobile overflow. It takes no screenshots:
-
-```sh
-# Keep node serve.ts running in another terminal.
-PLAYWRIGHT_PATH=/absolute/path/to/playwright/index.mjs \
-CHROMIUM_PATH=/absolute/path/to/chrome node tests/smoke.mjs
-```
-
-If Playwright is already resolvable locally and its Chromium is installed, `node tests/smoke.mjs` is sufficient.
+The game was smoke-tested in a desktop browser across its three rooms, screenshot modes, keyboard controls, hints and pause, and timeout. There were no console errors or external requests.
 
 ## Files
 
