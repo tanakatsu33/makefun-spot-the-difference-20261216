@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173f3c">
+<title>The Gilded Greenhouse — A little difference makes a garden</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header><a class="brand" href="./" aria-label="The Gilded Greenhouse home"><span class="brand-mark">✺</span><span>THE GILDED<br><b>GREENHOUSE</b></span></a><div class="edition">A CLOCKWORK CONSERVATORY <span>EST. 1893</span></div><div class="header-actions"><button id="sound" class="icon-button" aria-label="Toggle sound">♫ <span>Sound on</span></button><button id="pause" class="icon-button">Ⅱ <span>Pause</span></button></div></header>
+<main>
+<div class="chapter"><span id="chapter-label">A LITTLE DIFFERENCE MAKES A GARDEN</span><div id="chapters" aria-label="Scene progress"><i class="active">01</i><span></span><i>02</i><span></span><i>03</i></div></div>
+<section class="scene-heading"><div><p class="eyebrow" id="scene-kicker">WELCOME TO YOUR MORNING ROUNDS</p><h1 id="scene-title">Something wonderful is growing.</h1><p id="scene-subtitle">The beetles have been busy. Can you spot what they’ve changed?</p></div><div class="keeper-note"><span>✿</span><p>“A keen eye, a kind heart.<br>That’s all a keeper needs.”<small>— ADA, HEAD KEEPER</small></p></div></section>
+<section id="hud" aria-label="Hunt status"><div class="remaining"><strong id="remaining">7</strong><div><b>differences left</b><div id="beads"></div></div></div><div class="stat"><span>DAYLIGHT LEFT</span><b id="time">03:00</b><div class="time-track"><i id="time-fill"></i></div></div><div class="stat score"><span>KEEPER’S SCORE</span><b id="score">0000</b></div><button id="hint" class="hint-button">✧ <b>A little nudge</b> <span id="hints">3</span></button></section>
+<section class="pictures" aria-label="Compare the two conservatory pictures"><figure><figcaption><span><i></i> THE CONSERVATORY</span><small>as Ada left it</small></figcaption><div class="canvas-wrap"><canvas id="left" width="760" height="600" tabindex="0" aria-label="Original picture. Use arrows or WASD to move, Space to examine."></canvas></div></figure><div class="compare-seal">&</div><figure><figcaption><span><i></i> A LITTLE MISCHIEF</span><small>after the beetles visited</small></figcaption><div class="canvas-wrap"><canvas id="right" width="760" height="600" tabindex="0" aria-label="Changed picture. Click or tap a difference."></canvas></div></figure></section>
+<div class="under-pictures"><p id="message" role="status" aria-live="polite">Take your time. Little wonders are hiding in plain sight.</p><span>✦ HAND-DRAWN • FRESH EVERY ROUND</span></div>
+<footer><span><kbd>↑ ↓ ← →</kbd> / <kbd>W A S D</kbd> move <kbd>Shift</kbd> glide faster</span><span><kbd>Space</kbd> examine <kbd>H</kbd> hint <kbd>P</kbd> pause <kbd>M</kbd> sound</span><span id="best">Your first morning awaits.</span></footer>
+</main>
+</div>
+<div id="overlay" class="overlay"><section id="card" class="modal" aria-live="polite"></section></div>
+<script type="module" src="game.js"></script>
+</body></html>

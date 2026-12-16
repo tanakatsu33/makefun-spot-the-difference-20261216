@@ -1,0 +1,10 @@
+{
+  "viewport": { "width": 1280, "height": 1000 },
+  "seed": 1893,
+  "shots": [
+    { "name": "01-start", "file": "screenshots/01-start.jpg", "url": "/?shot=start&seed=1893", "mode": "start", "waitMs": 700, "description": "The greenhouse gates: title card over the fully illustrated dawn atrium." },
+    { "name": "02-play", "file": "screenshots/02-play.jpg", "url": "/?shot=play&seed=1893", "mode": "play", "waitMs": 700, "description": "A stable hunt in progress: three paired rings, four differences left, score and daylight visible." },
+    { "name": "03-end", "file": "screenshots/03-end.jpg", "url": "/?shot=end&seed=1893", "mode": "end", "waitMs": 700, "description": "Final keeper celebration, three starred rooms, title, total score and personal best." }
+  ],
+  "convention": "Serve game/ as the web root. Select a view with ?shot=start|play|end&seed=1893 (also accepts ?view= or #play). Shot views freeze the countdown and use the seed for stable hunts. No click, sound, external asset or saved progress is required. Capture the viewport, not a full-page scroll. The captured JPEGs are included in screenshots/."
+}
